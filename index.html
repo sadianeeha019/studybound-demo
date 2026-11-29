@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studybound is your study abroad application planner. Compare programs, build your roadmap, and track your applications.">
+  <meta name="theme-color" content="#12294b">
+  <title>Studybound · Study Abroad Planner</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#overview"><span class="brand-mark" data-icon="compass"></span>Studybound<span class="word-dot">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#overview" data-tab="overview" data-symbol="grid">Overview</a>
+        <a href="#matches" data-tab="matches" data-symbol="globe">Find Programs</a>
+        <a href="#roadmap" data-tab="roadmap" data-symbol="route">Roadmap</a>
+        <a href="#tracker" data-tab="tracker" data-symbol="folder">Applications</a>
+        <a href="#inbox" data-tab="inbox" data-symbol="inbox">Inbox</a>
+        <a href="#studio" data-tab="studio" data-symbol="studio">Studio</a>
+      </nav>
+      <button type="button" class="profile-button" data-action="profile"><span class="avatar" data-icon="user"></span><span>My profile</span></button>
+    </div>
+  </header>
+  <main id="view" class="shell"></main>
+  <footer class="footer shell"><span>Studybound · Study abroad planner</span><span><span data-workspace-sync>Connecting workspace…</span> <a href="#studio" data-action="studio-open-account">Demo data</a></span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
